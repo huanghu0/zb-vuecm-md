@@ -1,4 +1,4 @@
-# 获取exe的sha512 base64字符串
+# 批量向vue组件之间插入自定义内容
 
 全局安装 zb-vuecm-md
 npm i zb-vuecm-md -g

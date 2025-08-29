@@ -1,7 +1,7 @@
 {
   "name": "zb-vuecm-md",
   "version": "1.0.0",
-  "description": "批量向vue组件之间的插入自定义内容",
+  "description": "批量向vue组件之间插入自定义内容",
   "main": "index.js",
   "type": "module",
   "bin": {
@@ -12,7 +12,7 @@
   },
   "keywords": [
     "zb-vuecm-md",
-    "批量向vue组件之间的插入自定义内容"
+    "批量向vue组件之间插入自定义内容"
   ],
   "author": "huanghu",
   "license": "ISC",
